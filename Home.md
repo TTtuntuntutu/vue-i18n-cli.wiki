@@ -1,1 +1,1 @@
-Welcome to the Mondo-cli wiki!
+Welcome to the vue-i18n-cli wiki!
